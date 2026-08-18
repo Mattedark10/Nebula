@@ -1,0 +1,8 @@
+script_key="RxmbLOpyqEhrItWMpVTwQSGjtnMWYgwx";
+getgenv().NebulaVersion = "Full" -- Full / Lite 
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/AGTVoff/NebulaLoader/refs/heads/main/NebulaLoader.lua"
+))()
+
+-- Full = the script with all features
+-- Lite = ragebot only version for ue compatibility
